@@ -1,0 +1,80 @@
+#navBar{
+    background-color: rgb(34, 34, 65);
+}
+/*****NAVMENU */
+#offcanvasTop{
+    height: 30rem;
+}
+#navMenu{
+    display: none;
+    margin-top: -10px;
+}
+#mainLogo{
+    width: 130px;
+}
+@media (max-width: 1115px){
+    #navMenu{
+        display: block;
+    }
+    #cardsNav{
+        display: none;
+    }
+    #mainLogo{
+        width: 100px;
+        height: 30px;
+        margin-left: -120px;
+    }
+}
+#d-flex{
+    flex-wrap: wrap;
+}
+#cards{
+    background: transparent;
+}
+#numbe{
+    font-size: 20px;
+}
+@media (max-width: 1115px){
+    #numbe{
+        font-size: 15px;
+        margin-top: 10px;
+    }
+}
+#find{
+    background: transparent;
+}
+#find h1{
+    margin-top: 20px;
+    font-size: 45px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color: rgb(34, 34, 65);
+}
+#find h5{
+    color: rgb(185, 86, 19);
+}
+#find p{
+    font-size: 20px;
+}
+#find button{
+    background: rgb(185, 86, 19);
+    color: white;
+    padding: 10px 20px 10px 20px;
+    border-radius: 30px;
+}
+
+/********SITE MAP */
+#foot {
+    background: rgb(222, 222, 241);
+    flex-wrap: wrap;
+}
+#foot a{
+    border-left: 1px solid rgb(34, 34, 65);
+    padding-left: 10px;
+    padding-right: 10px;
+    color: rgb(34, 34, 65);
+}
+
+/*********FOOTER */
+#footer{
+    background-color: rgb(34, 34, 65);
+}

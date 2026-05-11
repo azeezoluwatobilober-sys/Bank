@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/fontawesome.min.css"
+        integrity="sha512-v8QQ0YQ3H4K6Ic3PJkym91KoeNT5S3PnDKvqnwqFD1oiqIl653crGZplPdU5KKtHjO0QKcQ2aUlQZYjHczkmGw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        crossorigin="anonymous"></script>
+        <link rel="icon" type="image/x-icon" href="../Image/Logo.JPG">
+</head>
+
+<body class="bodi bg-body-tertiary">
+    <div class="d-flex justify-content-between" id="d-flexNav">
+        <!-------------NAVBAR MENU ICON -->
+        <button class="btn" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasTop"
+            aria-controls="offcanvasTop" id="navMenu"><svg xmlns="http://www.w3.org/2000/svg" height="30px"
+                viewBox="0 -960 960 960" width="30px" fill="white">
+                <path d="M120-240v-80h720v80H120Zm0-200v-80h720v80H120Zm0-200v-80h720v80H120Z" />
+            </svg></button>
+
+        <div class="offcanvas offcanvas-top" tabindex="-1" id="offcanvasTop" aria-labelledby="offcanvasTopLabel">
+            <div class="offcanvas-header">
+                <h5 class="offcanvas-title" id="offcanvasTopLabel">Menu</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+            </div>
+            <div class="offcanvas-body">
+                <div class="card border-0" id="cards">
+                    <button class="btn bg-secondary text-white"><a class="nav-link" href="./GETHELP/gethelp.html">Get Help</button></a>
+                    <button class="btn bg-secondary text-white mt-3"><a class="nav-link" href="./SAVING/saving.html">Saving Account</a></button>
+                    <button class="btn bg-secondary text-white mt-3">ATM Locator</button>
+                    <button class="btn bg-secondary text-white mt-3">Search</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="card border-0 " style="width: 20rem;" id="cards">
+            <img class="img-fluid" src="./Image/disc1.png" alt="" id="discoverLogo">
+        </div>
+        <div class="card p-2 text-white border-0" style="width: 35rem;" id="cardsNav">
+            <div class="d-flex justify-content-evenly" id="innerCard">
+                <div class="mainHover">
+                    <a class="nav-link" href="#">All Product <svg xmlns="http://www.w3.org/2000/svg" height="24px"
+                            viewBox="0 -960 960 960" width="24px" fill="white">
+                            <path d="M480-344 240-584l56-56 184 184 184-184 56 56-240 240Z" />
+                        </svg></a>
+                    <div class="hoverr">
+                        <li>Credit Card</li>
+                        <li>Online Banking</li>
+                        <li>Personal Loan</li>
+                        <li>Student Loan</li>
+                        <li>Home Loan</li>
+                        <li>Discover loan</li>
+                    </div>
+                </div>
+                <a class="nav-link" href="#">Modern Money Blog</a>
+                <a class="nav-link" href="#"><svg xmlns="http://www.w3.org/2000/svg" height="30px"
+                        viewBox="0 -960 960 960" width="30px" fill="white">
+                        <path
+                            d="M480-480q33 0 56.5-23.5T560-560q0-33-23.5-56.5T480-640q-33 0-56.5 23.5T400-560q0 33 23.5 56.5T480-480Zm0 294q122-112 181-203.5T720-552q0-109-69.5-178.5T480-800q-101 0-170.5 69.5T240-552q0 71 59 162.5T480-186Zm0 106Q319-217 239.5-334.5T160-552q0-150 96.5-239T480-880q127 0 223.5 89T800-552q0 100-79.5 217.5T480-80Zm0-480Z" />
+                    </svg>Atm Locator</a>
+                <a class="nav-link" href="./DASHBOARD/dashboard.html"><svg xmlns="http://www.w3.org/2000/svg"
+                        height="30px" viewBox="0 -960 960 960" width="30px" fill="white">
+                        <path
+                            d="M784-120 532-372q-30 24-69 38t-83 14q-109 0-184.5-75.5T120-580q0-109 75.5-184.5T380-840q109 0 184.5 75.5T640-580q0 44-14 83t-38 69l252 252-56 56ZM380-400q75 0 127.5-52.5T560-580q0-75-52.5-127.5T380-760q-75 0-127.5 52.5T200-580q0 75 52.5 127.5T380-400Z" />
+                    </svg>Search</a>
+            </div>
+        </div>
+        <!-- Button trigger modal -->
+        <button type="button" class="btn " id="login" data-bs-toggle="modal" data-bs-target="#exampleModal">
+            <div class="d-flex">
+                <svg class="svg me-2" xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960"
+                    width="24px" fill="white">
+                    <path
+                        d="M480-120v-80h280v-560H480v-80h280q33 0 56.5 23.5T840-760v560q0 33-23.5 56.5T760-120H480Zm-80-160-55-58 102-102H120v-80h327L345-622l55-58 200 200-200 200Z" />
+                </svg> Login
+            </div>
+        </button>
+
+        <!-- Modal -->
+        <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+            <div class="modal-dialog ">
+                <div class="modal-content" id="mLogin">
+                    <div class="modal-header">
+                        <h1 class="modal-title fs-5 text-white" id="exampleModalLabel">Bank Login</h1>
+                        <button type="button" class="btn-close bg-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <form id="formInputt">
+                            <div class="mb-3">
+                                <label for="exampleInputEmail1" class="form-label text-white">Email address</label>
+                                <input type="email" class="form-control" id="exampleInputEmail1"
+                                    aria-describedby="emailHelp" required>
+                                <div id="emailHelp" class="form-text text-white">We'll never share your email with anyone else.
+                                </div>
+                            </div>
+                            <div class="mb-3">
+                                <label for="exampleInputPassword1" class="form-label text-white">Password</label>
+                                <input type="password" class="form-control" id="exampleInputPassword1" required>
+                            </div>
+                            <button type="submit" class="btn btn-primary">Login</button>
+                            <br>
+                            <p class="status text-danger" id="demoo"></p>
+                            <div class="d-flex">
+                                <a class="text-white" href="#"> Forget Password</a>
+                                <a class="ms-3 text-white" href="#">Sign Up</a>
+                            </div>
+                        </form>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-----------------SECOND CONTAINER -->
+    <div class="card border-0 sticky-top" id="secondConta">
+        <div class="d-flex justify-content-between bg-body-tertiary ps-5 pe-5">
+            <div class="card p-3 border-0" style="width: 40rem;" id="cards">
+                <div class="d-flex justify-content-between" id="cardss1">
+                    <a class="nav-link " href="#"><svg xmlns="http://www.w3.org/2000/svg" height="30px"
+                            viewBox="0 -960 960 960" width="30px" fill="#5f6368">
+                            <path
+                                d="M240-200h120v-240h240v240h120v-360L480-740 240-560v360Zm-80 80v-480l320-240 320 240v480H520v-240h-80v240H160Zm320-350Z" />
+                        </svg></a>
+                    <div class="checkingCont">
+                        <a class="nav-link" href="#">Checking <svg xmlns="http://www.w3.org/2000/svg" height="24px"
+                                viewBox="0 -960 960 960" width="24px" fill="rgb(34, 34, 65)">
+                                <path d="M480-344 240-584l56-56 184 184 184-184 56 56-240 240Z" />
+                            </svg></a>
+                        <div class="checkingHover">
+                            <li>Checking Account</li>
+                        </div>
+                    </div>
+                    <div class="savingCont">
+                        <a class="nav-link" href="#">Savings <svg xmlns="http://www.w3.org/2000/svg" height="24px"
+                                viewBox="0 -960 960 960" width="24px" fill="rgb(34, 34, 65)">
+                                <path d="M480-344 240-584l56-56 184 184 184-184 56 56-240 240Z" />
+                            </svg></a>
+                        <div class="savingHover">
+                            <a class="nav-link" href="./SAVING/saving.html"><li>Saving Account</li></a>
+                            <li>CD Account</li>
+                            <li>Money Market Account </li>
+                        </div>
+                    </div>
+                    <div class="retireCont">
+                        <a class="nav-link" href="#">Retirement <svg xmlns="http://www.w3.org/2000/svg" height="24px"
+                                viewBox="0 -960 960 960" width="24px" fill="rgb(34, 34, 65)">
+                                <path d="M480-344 240-584l56-56 184 184 184-184 56 56-240 240Z" />
+                            </svg></a>
+                        <div class="retireHover">
+                            <li>IRA CD Account</li>
+                            <li>IRA Saving Account</li>
+                            <li>Compare Retirement Account</li>
+                        </div>
+                    </div>
+                    <a class="nav-link" href="#">Help & Resources <svg xmlns="http://www.w3.org/2000/svg" height="24px"
+                            viewBox="0 -960 960 960" width="24px" fill="rgb(34, 34, 65)">
+                            <path d="M480-344 240-584l56-56 184 184 184-184 56 56-240 240Z" />
+                        </svg></a>
+                </div>
+            </div>
+            <div class="card p-3 border-0 text-center" style="width: 15rem;" id="cardss2">
+                <a class="nav-link fw-bold" href="#" id="openAct"> Open Account</a>
+            </div>
+        </div>
+    </div>
+
+    <!---------------THIRD CONTAINER -->
+    <div class="d-flex justify-content-evenly" id="thirdCont">
+        <img class="img-fluid" src="./Image/deposits-home-hero-img.avif" alt="">
+        <div class="card p-3 border-0" id="tCards">
+            <h3> Discover Online Banking</h3>
+            <h2>Take your money further with the right account</h2>
+            <h5 class="mt-3 text-white">From cash back on debit card purchases to 3.75% APY for your savings, we can
+                <u>help you find an account</u> that fits your goals.
+            </h5>
+        </div>
+    </div>
+
+    <!---------MAKE YOUR -->
+    <div class="container-fluid text-center text-dark p-2 bg-warning">
+        <p class="make fw-bold"><svg xmlns="http://www.w3.org/2000/svg" height="30px" viewBox="0 -960 960 960" width="30px"
+                fill="dark">
+                <path
+                    d="M560-440q-50 0-85-35t-35-85q0-50 35-85t85-35q50 0 85 35t35 85q0 50-35 85t-85 35ZM280-320q-33 0-56.5-23.5T200-400v-320q0-33 23.5-56.5T280-800h560q33 0 56.5 23.5T920-720v320q0 33-23.5 56.5T840-320H280Zm80-80h400q0-33 23.5-56.5T840-480v-160q-33 0-56.5-23.5T760-720H360q0 33-23.5 56.5T280-640v160q33 0 56.5 23.5T360-400Zm440 240H120q-33 0-56.5-23.5T40-240v-440h80v440h680v80ZM280-400v-320 320Z" />
+            </svg> Make your finacial resolution a reality. <u>Learn More</u></p>
+    </div>
+
+
+    <!--------- NO BANKING FEE -->
+    <div class="d-flex justify-content-evenly bg-white" id="d-flex">
+        <div class="card p-3 border-0" style="width: 40rem;" id="noBanking">
+            <h1>No Banking fee, No Suprises</h1>
+            <p class="mt-3">We're an online bank that says goodbye to gimmicks, gotchas, and fees.</p>
+            <h5 class="mt-4">No fee, period</h5>
+            <ul class="mt-3" id="noBankingLi">
+                <li><svg xmlns="http://www.w3.org/2000/svg" height="35px" viewBox="0 -960 960 960" width="35px"
+                        fill="brown">
+                        <path d="M382-240 154-468l57-57 171 171 367-367 57 57-424 424Z" />
+                    </svg> No Month fee on any account</li>
+                <li><svg xmlns="http://www.w3.org/2000/svg" height="35px" viewBox="0 -960 960 960" width="35px"
+                        fill="brown">
+                        <path d="M382-240 154-468l57-57 171 171 367-367 57 57-424 424Z" />
+                    </svg> No insuficient funds or overdraft fees</li>
+            </ul>
+            <a class="nav-link fs-5" href="./GETHELP/gethelp.html">Get help choosing a bank account <svg xmlns="http://www.w3.org/2000/svg" height="30px" viewBox="0 -960 960 960" width="30px" fill="rgb(185, 86, 19)"><path d="M647-440H160v-80h487L423-744l57-56 320 320-320 320-57-56 224-224Z"/></svg></a>
+        </div>
+        <img class="img-fluid" src="./Image/deposits-home-no-fees-img.avif" style="width: 40rem;" alt="">
+    </div>
+
+    <!--------------ALL THE IMPORTANT -->
+    <div class="container-fluid text-center mt-3" id="allImportant">
+        <h1>All the important banking perks</h1>
+        <h5>Simple terms? Check. What about outstanding rewards and excellent service? Yeah, we have that too.</h5>
+    </div>
+
+    <!--------CASH BACK -->
+    <div class="d-flex justify-content-center mt-3" id="d-flex">
+        <div class="card p-2 m-3" style="width: 18rem;" id="cashCard">
+            <h1>1% Cash Back</h1>
+            <p>on up to $3,000 in debit card purchases each month</p>
+            <h5 class="mt-3">Checking Account</h5>
+        </div>
+        <div class="card p-2 m-3" style="width: 18rem;" id="cashCard">
+            <h1>3.75% APY</h1>
+            <p>Watch your money grow</p>
+            <h5 class="mt-3">Online Savings Account</h5>
+        </div>
+        <div class="card p-2 m-3" style="width: 18rem;" id="cashCard">
+            <h1>4.00% APY</h1>
+            <h4>12 Months</h4>
+            <h5 class="mt-3"> Certificate of deposit</h5>
+
+        </div>
+    </div>
+
+    <!-------OPEN ACCOUNT FORM -->
+    <div class="d-flex justify-content-center mt-5">
+        <div class="card p-3 border-0 shadow" style="width: 25rem;" id="openForm">
+            <h2 class="text-center">Open An Account</h2>
+            <select class="form-select mt-3" aria-label="Default select example">
+                <option selected class="fs-5">Select an account type</option>
+                <option value="1">One</option>
+                <option value="2">Two</option>
+                <option value="3">Three</option>
+            </select>
+            <div class="d-flex justify-content-center mt-3">
+                <button class="btn pt-2 ps-5 pe-5 pb-2 text-white">Open An Account</button>
+            </div>
+            <a class="mt-3 text-center" href="#">Help me decide</a>
+        </div>
+    </div>
+
+
+    <!-- CAROUSEL FOR THE DISCOVER -->
+
+    <div class="card mt-4 border-0 p-5" id="carousel">
+        <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <div class="d-flex justify-content-center">
+                        <div class="card border-0" id="cards">
+                            <h3>Lorem Me</h3>
+                            <p class="w-50">Discover®, NerdWallet's 2025 winner for Best Online Banking Experience Overall
+                                Opens modal dialog</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="d-flex justify-content-evenly mt-3" id="d-flex">
+                        <h3>Lorem Me</h3>
+                        <p class="w-50">“Discover’s high-yield savings account is among the best in its online class.”
+                        </p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="d-flex justify-content-evenly mt-3" id="d-flex">
+                        <h3>Lorem Me</h3>
+                        <p class="w-50">“Discover is an online bank providing one of the most attractive checking
+                            account offers in the industry. With it you can earn cash back on debit card purchases,
+                            while paying no monthly fees.”</p>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying"
+                data-bs-slide="prev">
+                <span class="carousel-control-prev-icon bg-primary p-3 rounded" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying"
+                data-bs-slide="next">
+                <span class="carousel-control-next-icon bg-primary p-3 rounded" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+    </div>
+
+    <!--------NEW YEAR -->
+    <div class="d-flex justify-content-center mt-3" id="d-flex">
+        <img class="img-fluid mt-3" src="./Image/Happy People.jpg" style="width: 42rem;" alt="">
+        <div class="card p-3 border-0 mt-3" style="width: 42rem;" id="newYear">
+            <h1>New Year, New Opportunity</h1>
+            <p>No matter what your financial goals are for 2025, there are ways we can help you achieve them.</p>
+            <li class="nav-link mt-3">Earn interest over 5X the National Savings Average with an Online Savings Account.
+                Opens modal dialog</li>
+            <li class="nav-link mt-3">Get cash back and early access to paychecks with Cashback Debit. Opens modal
+                dialog</li>
+            <li class="nav-link mt-3">Plan your retirement or supplement your nest egg further by choosing the right
+                IRA.</li>
+            <p class="mt-3">You can also check out our Modern Money Blog for more banking insights and strategies or
+                take our quiz if you need help deciding which account is right for you.</p>
+        </div>
+    </div>
+    <div class="d-flex justify-content-center mt-3" id="d-flex">
+        <div class="card p-5 border-0 mt-3" style="width: 42rem;" id="newYear2">
+            <h1 class="mt-5">Right here when you need us</h1>
+            <p>See which of over 60,000 no-fee ATMs are at the stores you already frequent. Opens modal dialog</p>
+            <input type="email" class="form-control bg-transparent mt-3 w-75" id="exampleInputEmail1"
+                aria-describedby="emailHelp" placeholder="Adrress or Zip Code ">
+        </div>
+        <img class="img-fluid mt-3" src="./Image/Driving2.jpg" style="width: 42rem;" alt="">
+    </div>
+
+    <!--------OPEN A DISCOVER BANK ACCOUNT -->
+    <div class="d-flex justify-content-evenly mt-3" id="d-flex">
+        <div class="card p-4 border-0" style="width: 50rem;" id="openD">
+            <h1>Opening a discover banking account could'nt be simpler</h1>
+            <li class="nav-link mt-3">Give us a few basics (like address and Social Security Number), and we’ll get the
+                ball rolling.</li>
+            <li class="nav-link mt-3">Make a deposit now or come back and do it later. Whatever works for you.</li>
+            <li class="nav-link mt-3">Check your email for a confirmation, and you’re on your way to making your
+                financial goals a reality.</li>
+            <div class="d-flex justify-content-center mt-3">
+                <a class="nav-link" href="#"> Open an account</a>
+            </div>
+        </div>
+        <div class="card p-3" style="width: 30rem;" id="openD2">
+            <h1>Need Help?</h1>
+            <h2 class="fw-bold">We've got you back</h2>
+            <h2 class="mt-5">Our customer care service team is available 24/7</h2>
+            <h3 class="mt-3">1 (800) 347-7000</h3>
+        </div>
+    </div>
+
+    <!--------MODERN MONEY -->
+    <div class="card bg-white border-0 p-3">
+        <div class="container-fluid text-center mt-3" id="modern">
+            <h2>Modern Money block</h2>
+        </div>
+        <div class="d-flex justify-content-evenly" id="d-flex">
+            <div class="card border-0 mt-3" style="width: 18rem;" id="cards">
+                <img src="./Image/therepy image.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <p class="card-text fs-5">How does interest work on a savings account?</p>
+                </div>
+            </div>
+            <div class="card border-0 mt-3" style="width: 18rem;" id="cards">
+                <img src="./Image/Man-therapy.jpeg" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <p class="card-text fs-5">5 steps to open an online checking account</p>
+                </div>
+            </div>
+            <div class="card border-0 mt-3" style="width: 18rem;" id="cards">
+                <img src="./Image/therepy image 3.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <p class="card-text fs-5">How do bank holidays affect direct deposit and other transactions?</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!---------FIND THE RIGHT ACCOUNT -->
+    <div class="d-flex justify-content-evenly p-4" id="right">
+        <div class="card p-3 border-0 text-white" id="findCards">
+            <svg class="text-center" xmlns="http://www.w3.org/2000/svg" height="80px" viewBox="0 -960 960 960" width="80px" fill="white"><path d="M480-80q-83 0-156-31.5T197-197q-54-54-85.5-127T80-480q0-83 31.5-156T197-763q54-54 127-85.5T480-880q146 0 255.5 91.5T872-559h-82q-19-73-68.5-130.5T600-776v16q0 33-23.5 56.5T520-680h-80v80q0 17-11.5 28.5T400-560h-80v80h80v120h-40L168-552q-3 18-5.5 36t-2.5 36q0 131 92 225t228 95v80Zm364-20L716-228q-21 12-45 20t-51 8q-75 0-127.5-52.5T440-380q0-75 52.5-127.5T620-560q75 0 127.5 52.5T800-380q0 27-8 51t-20 45l128 128-56 56ZM620-280q42 0 71-29t29-71q0-42-29-71t-71-29q-42 0-71 29t-29 71q0 42 29 71t71 29Z"/></svg>
+            <h4 class="mt-3 text-center">Find the right account for you</h4>
+        </div>
+        <div class="card p-3 border-0 text-white" id="findCards">
+            <svg xmlns="http://www.w3.org/2000/svg" height="80px" viewBox="0 -960 960 960" width="80px" fill="white"><path d="M280-40q-33 0-56.5-23.5T200-120v-720q0-33 23.5-56.5T280-920h400q33 0 56.5 23.5T760-840v720q0 33-23.5 56.5T680-40H280Zm0-200v120h400v-120H280Zm200 100q17 0 28.5-11.5T520-180q0-17-11.5-28.5T480-220q-17 0-28.5 11.5T440-180q0 17 11.5 28.5T480-140ZM280-320h400v-400H280v400Zm0-480h400v-40H280v40Zm0 560v120-120Zm0-560v-40 40Z"/></svg>
+            <h4 class="mt-3 text-center">Learn about the discover app</h4>
+        </div>
+        <div class="card p-3 border-0 text-white" id="findCards">
+            <svg xmlns="http://www.w3.org/2000/svg" height="80px" viewBox="0 -960 960 960" width="80px" fill="white"><path d="M80-160v-120h80v-440q0-33 23.5-56.5T240-800h600v80H240v440h240v120H80Zm520 0q-17 0-28.5-11.5T560-200v-400q0-17 11.5-28.5T600-640h240q17 0 28.5 11.5T880-600v400q0 17-11.5 28.5T840-160H600Zm40-120h160v-280H640v280Zm0 0h160-160Z"/></svg>
+            <h4 class="mt-3 text-center">Banking features you need</h4>
+        </div>
+    </div>
+
+
+    <!--------------ONLINE BANKING PRODUCT -->
+    <div class="d-flex justify-content-evenly p-4" id="d-flex">
+        <div class="card p-3 border-0" style="width: 20rem;" id="online">
+            <ul>
+                <li>Online banking product</li>
+                <li>Checking Account</li>
+                <li>Online Saving acoount</li>
+                <li>Money Market Account</li>
+                <li>CD Account</li>
+                <li>IRA CD Account</li>
+                <li>Compare Retirement Account</li>
+                <li>Find an Account</li>
+                <li>CD Rates</li>
+            </ul>
+        </div>
+        <div class="card p-3 border-0" style="width: 20rem;" id="online">
+            <ul>
+                <li>Help and Resources</li>
+                <li>FAQ</li>
+                <li>ATM Locator</li>
+                <li>Form and documents</li>
+                <li>Secure Document Upload</li>
+                <li>Mobile Banking</li>
+                <li>Digital Wallet</li>
+                <li>features and Benefits</li>
+                <li>Modern Money Blog</li>
+                <li>FDIC Deposite Insurance</li>
+            </ul>
+        </div>
+        <div class="card p-3 border-0" style="width: 20rem;" id="online">
+            <ul>
+                <li>Other Discover Product</li>
+                <li>Credit Cards</li>
+                <li>Home Loans</li>
+                <li>Personal Loans</li>
+                <li>Student Loans</li>
+            </ul>
+        </div>
+        <div class="card p-3 border-0" style="width: 20rem;" id="online">
+            <ul>
+                <li>About Discover</li>
+                <li>Finacial Education</li>
+                <li>Investor Relation</li>
+                <li>Merchart</li>
+                <li>News Rooms</li>
+            </ul>
+
+        </div>
+    </div>
+
+    <!---------------FOOTER -->
+    <div class="d-flex justify-content-between" id="footer">
+        <div class="card p-2 border-0" style="width: 30rem;" id="cards">
+                <img src="./Image/disc1.png" style="width: 150px;" alt="">
+        </div>
+        <div class="card p-2 border-0" style="width: 20rem;" id="cards">
+            <p class="text-white">2025 discover bank, Member FDIC</p>
+        </div>
+    </div>
+
+    <script src="./index.js"></script>
+</body>
+
+</html>

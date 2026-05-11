@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atm Cards</title>
+    <link rel="stylesheet" href="atm.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/fontawesome.min.css"
+        integrity="sha512-v8QQ0YQ3H4K6Ic3PJkym91KoeNT5S3PnDKvqnwqFD1oiqIl653crGZplPdU5KKtHjO0QKcQ2aUlQZYjHczkmGw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        crossorigin="anonymous"></script>
+        <link rel="icon" type="image/x-icon" href="../Image/Logo.JPG">
+</head>
+<!--Start of Tawk.to Script-->
+<script type="text/javascript">
+  var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+  (function(){
+  var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+  s1.async=true;
+  s1.src='https://embed.tawk.to/6701cf9e37379df10df240c0/1i9fh6242';
+  s1.charset='UTF-8';
+  s1.setAttribute('crossorigin','*');
+  s0.parentNode.insertBefore(s1,s0);
+  })();
+  </script>
+  <!--End of Tawk.to Script-->
+
+<body class="bodi bg-body-tertiary">
+    <div class="d-flex justify-content-between p-3 fixed-top" id="NavDash">
+    <!--------DASHBOARD OFFCANVAS -->
+    <div class="dropdown" id="dashOff">
+        <button class="btn " type="button" data-bs-toggle="dropdown" aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" height="30px" viewBox="0 -960 960 960" width="30px" fill="white"><path d="M400-480q-66 0-113-47t-47-113q0-66 47-113t113-47q66 0 113 47t47 113q0 66-47 113t-113 47ZM80-160v-112q0-33 17-62t47-44q51-26 115-44t141-18h14q6 0 12 2-8 18-13.5 37.5T404-360h-4q-71 0-127.5 18T180-306q-9 5-14.5 14t-5.5 20v32h252q6 21 16 41.5t22 38.5H80Zm560 40-12-60q-12-5-22.5-10.5T584-204l-58 18-40-68 46-40q-2-14-2-26t2-26l-46-40 40-68 58 18q11-8 21.5-13.5T628-460l12-60h80l12 60q12 5 22.5 11t21.5 15l58-20 40 70-46 40q2 12 2 25t-2 25l46 40-40 68-58-18q-11 8-21.5 13.5T732-180l-12 60h-80Zm40-120q33 0 56.5-23.5T760-320q0-33-23.5-56.5T680-400q-33 0-56.5 23.5T600-320q0 33 23.5 56.5T680-240ZM400-560q33 0 56.5-23.5T480-640q0-33-23.5-56.5T400-720q-33 0-56.5 23.5T320-640q0 33 23.5 56.5T400-560Zm0-80Zm12 400Z"/></svg>
+            <svg class="dropSvg" xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="white"><path d="M480-360 280-560h400L480-360Z"/></svg>
+        </button>
+        <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="../DASHBOARD/dashboard.html">Account</a></li>
+          <li><a class="dropdown-item" href="../PROFILE/profile.html">Profile</a></li>
+          <li><a class="dropdown-item" href="../SETTINGS/settings.html">Settings</a></li>
+          <li><a class="dropdown-item text-danger" href="../index.html">Log Out</a></li>
+        </ul>
+    </div>
+    <a href="#"><img src="../Image/disc1.png" alt="" id="mainLogo">
+    <div class="card border-0 w-75" id="dashNavs">
+        <div class="d-flex justify-content-evenly">
+            <a class="nav-link text-white fw-bold" href="../DASHBOARD/dashboard.html">Account</a>
+            <a class="nav-link text-white fw-bold" href="../PROFILE/profile.html">Profile</a>
+            <a class="nav-link text-white fw-bold" href="">Settings</a>
+        </div>
+    </div>
+    <div class="d-flex">
+        <a id="offA" class="nav-link text-danger fw-bold" href="../index.html"><svg xmlns="http://www.w3.org/2000/svg" height="30px"
+            viewBox="0 -960 960 960" width="30px" fill="white">
+            <path
+                d="M200-120q-33 0-56.5-23.5T120-200v-560q0-33 23.5-56.5T200-840h280v80H200v560h280v80H200Zm440-160-55-58 102-102H360v-80h327L585-622l55-58 200 200-200 200Z" />
+        </svg>Log-out</a>
+        <div class="card border-0" id="cards">
+            <!-------NOTIFICATION -->
+            <div class="dropdown" id="dropDown">
+                <a class="btn border-0" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                    <svg  xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="white"><path d="M160-200v-80h80v-280q0-83 50-147.5T420-792v-28q0-25 17.5-42.5T480-880q25 0 42.5 17.5T540-820v28q80 20 130 84.5T720-560v280h80v80H160Zm320-300Zm0 420q-33 0-56.5-23.5T400-160h160q0 33-23.5 56.5T480-80ZM320-280h320v-280q0-66-47-113t-113-47q-66 0-113 47t-47 113v280Z"/></svg>
+                </a>
+              
+                <ul class="dropdown-menu" style="width: 20rem;" id="dropDownUl">
+                  <div class="card p-3 border-0">
+                    <div class="d-flex justify-content-between">
+                      <p class="me-1"><svg xmlns="http://www.w3.org/2000/svg" height="18px" viewBox="0 -960 960 960" width="18px"
+                        fill="red">
+                        <path
+                            d="M480-280q83 0 141.5-58.5T680-480q0-83-58.5-141.5T480-680q-83 0-141.5 58.5T280-480q0 83 58.5 141.5T480-280Zm0 200q-83 0-156-31.5T197-197q-54-54-85.5-127T80-480q0-83 31.5-156T197-763q54-54 127-85.5T480-880q83 0 156 31.5T763-763q54 54 85.5 127T880-480q0 83-31.5 156T763-197q-54 54-127 85.5T480-80Zm0-80q134 0 227-93t93-227q0-134-93-227t-227-93q-134 0-227 93t-93 227q0 134 93 227t227 93Zm0-320Z" />
+                    </svg> </p>
+                      <p>Welcome back, Benson Trimble!!!</p>
+                    </div>
+                  </div>
+                </ul>
+              </div>
+            
+            <span class="notify text-white" id="notify">1</span>
+        </div>
+    </div>
+</div>
+
+<!---------MAIN CARDS -->
+<div class="card border-0 p-5" id="cardsB">
+    <div class="container-fluid text-center text-white mt-3 fw-bold">
+        ATM CARDS
+    </div>
+
+    <div class="d-flex justify-content-evenly mt-3" id="d-flex">
+        <div class="flip-box mt-5">
+            <div class="flip-box-inner">
+              <div class="flip-box-front">
+                <img class="img-fluid rounded-3" src="../Image/card front.jpg" alt="Paris">
+              </div>
+              <div class="flip-box-back">
+                <img class=" img-fluid rounded-3" src="../Image/card back.jpg" alt="Paris" >
+              </div>
+            </div>
+        </div>
+
+        <div class="flip-box mt-5">
+            <div class="flip-box-inner">
+              <div class="flip-box-front">
+                <img class="img-fluid rounded-3" src="../Image/card front 2.png" alt="Paris">
+              </div>
+              <div class="flip-box-back">
+                <img class="img-fluid rounded-3" src="../Image/card back 2.jpg" alt="Paris" >
+              </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="d-flex justify-content-center mt-3" id="d-flex">
+        <div class="flip-box mt-5">
+            <div class="flip-box-inner">
+              <div class="flip-box-front">
+                <img class="img-fluid rounded-3" src="../Image/card front 3.png" alt="Paris">
+              </div>
+              <div class="flip-box-back">
+                <img class=" img-fluid rounded-3" src="../Image/card back.jpg" alt="Paris" >
+              </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="contanier-fluid text-center mt-3">
+    <p id="privacy">Privacy & Term <span class="pSpan"> Provide FeedBack</span></p>
+</div>
+
+<script src="atm.js"></script>
+</body>
+</html>
